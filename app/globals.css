@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background-color: #faf7f2; /* cream */
+  color: #1f2937;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Prevent iOS from auto-zooming when focusing inputs (font-size < 16px triggers it). */
+input,
+textarea,
+select {
+  font-size: 16px;
+}
+
+/* Respect notches on iPhone 14 Pro Max. */
+body {
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
